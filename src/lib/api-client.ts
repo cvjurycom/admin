@@ -1,9 +1,5 @@
-// In production, calls go through the same-origin /api rewrite in
-// vercel.json (proxied to the Render backend) to avoid CORS. Local dev
-// hits the Render backend directly.
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL ??
-  (import.meta.env.PROD ? "/api" : "https://cvjury-sze3.onrender.com/api")
+// Base URL for all API calls, set via VITE_API_BASE_URL in .env.
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? ""
 
 const ACCESS_TOKEN_KEY = "cvjury_access_token"
 // Duplicated from auth.ts's USER_KEY to avoid a circular import between the

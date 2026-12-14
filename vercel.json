@@ -1,6 +1,9 @@
 {
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "https://cvjury-sze3.onrender.com/api/$1" },
+    {
+      "source": "/api/(.*)",
+      "destination": "https://dev-api.cvjury.com/api/$1"
+    },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
